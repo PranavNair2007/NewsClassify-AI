@@ -1,0 +1,52 @@
+erDiagram
+    PREDICTIONS ||--o{ EDITORIAL_REVIEWS : "reviewed_by"
+    PREDICTIONS ||--o{ FEEDBACK : "generates"
+    PREDICTIONS {
+        int id PK
+        string article_uid
+        string session_id
+        string headline
+        string article_text
+        string predicted_category
+        float confidence
+        string second_category
+        string decision_status
+        string final_category
+        string secondary_category
+        string review_status
+        string model_version
+        string created_at
+    }
+    EDITORIAL_REVIEWS {
+        int id PK
+        int prediction_id FK
+        string editor_action
+        string approved_category
+        string secondary_category
+        string remarks
+        string reviewed_by
+        string reviewed_at
+    }
+    FEEDBACK {
+        int id PK
+        int prediction_id FK
+        string headline
+        string article_text
+        string predicted_category
+        string verified_category
+        int is_verified
+        int used_in_retraining
+        string created_at
+    }
+    MODEL_VERSIONS {
+        int id PK
+        string version
+        float accuracy
+        float macro_f1
+        float alpha
+        float confidence_threshold
+        int training_samples
+        int feedback_samples_used
+        int is_active
+        string created_at
+    }

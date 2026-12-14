@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+.venv.nosync/
+venv/
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Local runtime DB (keep schema, ignore user runtime artifacts if desired, or track sample)
+database/*.db
+database/*.db-journal
+database/*.db-wal
+
+# Respect BBC News copyright: do not commit raw/full-text BBC corpus files to public GitHub
+# Users fetch the corpus locally via `python -m src.download_data`.
+data/raw/*.zip
+data/raw/*.csv
+data/processed/*.csv
+
+# Environment secrets
+.env
+.streamlit/secrets.toml
+
+.venv
+.venv/
+
+.venv.nosync
+.venv.nosync/
+.pytest_cache/

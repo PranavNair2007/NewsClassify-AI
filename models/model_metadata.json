@@ -1,0 +1,134 @@
+{
+  "model_version": "v1.0.0",
+  "training_date_utc": "2026-12-14 17:33:10 UTC",
+  "algorithm": "Multinomial Naive Bayes (MultinomialNB)",
+  "vectorizer": "CountVectorizer (Bag of Words)",
+  "categories": [
+    "business",
+    "entertainment",
+    "politics",
+    "sports"
+  ],
+  "random_state": 42,
+  "split_sizes": {
+    "total": 1739,
+    "train": 1217,
+    "validation": 261,
+    "test": 261
+  },
+  "hyperparameters": {
+    "alpha": 0.1,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.9,
+    "max_features": 15000,
+    "vocabulary_size": 15000
+  },
+  "confidence_thresholds": {
+    "auto_threshold": 0.8,
+    "uncertain_threshold": 0.6,
+    "margin_threshold": 0.15,
+    "min_recognized_tokens": 2
+  },
+  "validation_summary": {
+    "accuracy": 0.9847,
+    "macro_f1": 0.9846,
+    "calibration": {
+      "mean_multiclass_brier_score": 0.0081,
+      "selected_auto_threshold": 0.8,
+      "selected_uncertain_threshold": 0.6,
+      "selected_margin_threshold": 0.15,
+      "note": "Multinomial Naive Bayes independence assumption can produce extreme probabilities close to 0 or 1; probabilities are treated as confidence scores rather than calibrated frequencies."
+    }
+  },
+  "vectorizer_experiments": [
+    {
+      "config_name": "BoW Unigram (min_df=2, max_df=0.90, max_feat=10000)",
+      "vectorizer_type": "BOW",
+      "ngram_range": "(1, 1)",
+      "min_df": 2,
+      "max_df": 0.9,
+      "max_features": 10000,
+      "vocabulary_size": 10000,
+      "val_accuracy": 0.9732,
+      "val_macro_f1": 0.972
+    },
+    {
+      "config_name": "BoW Unigram (min_df=2, max_df=0.95, max_feat=None)",
+      "vectorizer_type": "BOW",
+      "ngram_range": "(1, 1)",
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": "Unlimited",
+      "vocabulary_size": 11618,
+      "val_accuracy": 0.9693,
+      "val_macro_f1": 0.9676
+    },
+    {
+      "config_name": "BoW Unigram (min_df=3, max_df=0.85, max_feat=8000)",
+      "vectorizer_type": "BOW",
+      "ngram_range": "(1, 1)",
+      "min_df": 3,
+      "max_df": 0.85,
+      "max_features": 8000,
+      "vocabulary_size": 8000,
+      "val_accuracy": 0.9732,
+      "val_macro_f1": 0.972
+    },
+    {
+      "config_name": "BoW Unigram+Bigram (min_df=2, max_df=0.90, max_feat=15000)",
+      "vectorizer_type": "BOW",
+      "ngram_range": "(1, 2)",
+      "min_df": 2,
+      "max_df": 0.9,
+      "max_features": 15000,
+      "vocabulary_size": 15000,
+      "val_accuracy": 0.9732,
+      "val_macro_f1": 0.972
+    },
+    {
+      "config_name": "TF-IDF Unigram (min_df=2, max_df=0.90, max_feat=10000)",
+      "vectorizer_type": "TFIDF",
+      "ngram_range": "(1, 1)",
+      "min_df": 2,
+      "max_df": 0.9,
+      "max_features": 10000,
+      "vocabulary_size": 10000,
+      "val_accuracy": 0.9655,
+      "val_macro_f1": 0.9627
+    }
+  ],
+  "alpha_experiments": [
+    {
+      "alpha": 0.1,
+      "val_accuracy": 0.9847,
+      "val_macro_f1": 0.9846
+    },
+    {
+      "alpha": 0.5,
+      "val_accuracy": 0.9808,
+      "val_macro_f1": 0.9808
+    },
+    {
+      "alpha": 1.0,
+      "val_accuracy": 0.9732,
+      "val_macro_f1": 0.972
+    },
+    {
+      "alpha": 2.0,
+      "val_accuracy": 0.9732,
+      "val_macro_f1": 0.972
+    }
+  ],
+  "test_evaluation": {
+    "accuracy": 0.9808,
+    "macro_precision": 0.981,
+    "macro_recall": 0.981,
+    "macro_f1": 0.9809,
+    "weighted_f1": 0.9809,
+    "misclassified_count": 5
+  }
+}

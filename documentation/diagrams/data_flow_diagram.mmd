@@ -1,0 +1,11 @@
+flowchart TD
+    ExtUser([Newsroom User / Editor]) -->|Headline, Body or CSV| P1((1.0 Text Preprocessing))
+    P1 -->|Normalized Tokens| P2((2.0 Feature Extraction & Inference))
+    D1[(Saved Joblib Pipeline)] -->|Vocabulary & Log-Probs| P2
+    P2 -->|Probabilities & Vocab Coverage| P3((3.0 Confidence Triage))
+    P3 -->|Logged Prediction| D2[(SQLite predictions Table)]
+    P3 -->|Flagged Item| P4((4.0 Editorial Review))
+    ExtUser -->|Approve / Correct| P4
+    P4 -->|Verified Label| D3[(SQLite feedback Table)]
+    D3 -->|Verified Batch| P5((5.0 Controlled Retrain))
+    P5 -->|Approved Version| D1

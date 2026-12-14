@@ -1,0 +1,84 @@
+{
+  "model_version": "v1.0.0",
+  "test_samples": 261,
+  "accuracy": 0.9808,
+  "macro_precision": 0.981,
+  "macro_recall": 0.981,
+  "macro_f1": 0.9809,
+  "weighted_precision": 0.9812,
+  "weighted_recall": 0.9808,
+  "weighted_f1": 0.9809,
+  "misclassified_count": 5,
+  "latency": {
+    "batch_total_ms": 202.09,
+    "avg_ms_per_article_batch": 0.774,
+    "single_article_mean_ms": 0.621,
+    "single_article_p95_ms": 0.907
+  },
+  "labels": [
+    "business",
+    "entertainment",
+    "politics",
+    "sports"
+  ],
+  "confusion_matrix": [
+    [
+      73,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      53,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      58,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      72
+    ]
+  ],
+  "per_class": [
+    {
+      "Category": "Business",
+      "category_key": "business",
+      "Precision": 0.9733,
+      "Recall": 0.9733,
+      "F1-score": 0.9733,
+      "Support": 75
+    },
+    {
+      "Category": "Entertainment",
+      "category_key": "entertainment",
+      "Precision": 1.0,
+      "Recall": 0.9815,
+      "F1-score": 0.9907,
+      "Support": 54
+    },
+    {
+      "Category": "Politics",
+      "category_key": "politics",
+      "Precision": 0.9508,
+      "Recall": 0.9831,
+      "F1-score": 0.9667,
+      "Support": 59
+    },
+    {
+      "Category": "Sports",
+      "category_key": "sports",
+      "Precision": 1.0,
+      "Recall": 0.9863,
+      "F1-score": 0.9931,
+      "Support": 73
+    }
+  ]
+}

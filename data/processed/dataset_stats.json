@@ -1,0 +1,31 @@
+{
+  "raw_total_articles": 2225,
+  "raw_category_counts": {
+    "sports": 511,
+    "business": 510,
+    "politics": 417,
+    "tech": 401,
+    "entertainment": 386
+  },
+  "excluded_other_categories": 401,
+  "missing_title_in_target": 0,
+  "missing_text_in_target": 0,
+  "removed_missing_or_invalid": 0,
+  "removed_exact_duplicates": 48,
+  "removed_near_duplicates": 37,
+  "cleaned_total_articles": 1739,
+  "cleaned_category_counts": {
+    "business": 497,
+    "sports": 489,
+    "politics": 391,
+    "entertainment": 362
+  },
+  "dataset_source": "BBC News Full-Text Dataset (Greene & Cunningham, UCD / ICML 2006)",
+  "dataset_url": "http://mlg.ucd.ie/files/datasets/bbc-fulltext.zip",
+  "target_categories": [
+    "business",
+    "entertainment",
+    "politics",
+    "sports"
+  ]
+}

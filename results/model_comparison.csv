@@ -1,0 +1,7 @@
+Model,Validation Accuracy,Validation Macro F1,Validation Weighted F1,Training Time (ms),Batch Inference Time (ms),Primary Model
+Multinomial Naive Bayes (alpha=0.1),0.9847,0.9846,0.9847,3.41,0.42,Yes
+Multinomial Naive Bayes (baseline alpha=1.0),0.9732,0.972,0.9734,3.58,0.42,Comparison
+Logistic Regression,0.977,0.9763,0.977,167.31,0.67,Comparison
+Linear SVM (Calibrated),0.9732,0.9725,0.9733,78.64,2.37,Comparison
+Decision Tree,0.8544,0.8507,0.8557,134.31,0.37,Comparison
+Random Forest,0.977,0.9765,0.977,596.15,25.73,Comparison

@@ -1,0 +1,7 @@
+auto_threshold,auto_categorised_count,auto_categorised_pct,auto_accuracy_pct,auto_errors_count,forwarded_to_editors_count,forwarded_to_editors_pct
+0.7,260,99.62,98.46,4,1,0.38
+0.75,260,99.62,98.46,4,1,0.38
+0.8,260,99.62,98.46,4,1,0.38
+0.85,260,99.62,98.46,4,1,0.38
+0.9,260,99.62,98.46,4,1,0.38
+0.95,260,99.62,98.46,4,1,0.38

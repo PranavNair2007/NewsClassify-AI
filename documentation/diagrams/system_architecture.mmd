@@ -1,0 +1,12 @@
+flowchart LR
+    U[User / Journalist] --> UI[Streamlit Newsroom Interface]
+    UI --> PP[Text Preprocessing Pipeline]
+    PP --> CV[CountVectorizer Bag of Words]
+    CV --> MNB[Multinomial Naive Bayes]
+    MNB --> PR[Category Probability Scores]
+    PR --> CD{Confidence & Vocab Decision}
+    CD -->|High Confidence >= 80% & Margin >= 15 pp| AC[Automatic Classification]
+    CD -->|Low Confidence / Overlap / Low Vocab| ER[Editorial Review Queue]
+    AC --> DB[(SQLite Newsroom Database)]
+    ER --> ED[Human Editor Decision]
+    ED --> DB

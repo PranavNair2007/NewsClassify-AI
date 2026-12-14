@@ -1,0 +1,424 @@
+{
+  "total_articles": 1739,
+  "num_categories": 4,
+  "category_counts": {
+    "business": 497,
+    "entertainment": 362,
+    "politics": 391,
+    "sports": 489
+  },
+  "category_percentages": {
+    "business": 28.58,
+    "entertainment": 20.82,
+    "politics": 22.48,
+    "sports": 28.12
+  },
+  "imbalance_ratio": 1.37,
+  "is_reasonably_balanced": true,
+  "raw_vocabulary_size": 51959,
+  "clean_vocabulary_size": 24166,
+  "total_clean_tokens": 334464,
+  "avg_raw_words_overall": 357.09,
+  "avg_clean_words_overall": 192.33,
+  "min_raw_words": 89,
+  "max_raw_words": 4432,
+  "top_20_overall_words": [
+    {
+      "word": "said",
+      "count": 5419
+    },
+    {
+      "word": "mr",
+      "count": 2330
+    },
+    {
+      "word": "year",
+      "count": 1854
+    },
+    {
+      "word": "us",
+      "count": 1511
+    },
+    {
+      "word": "new",
+      "count": 1381
+    },
+    {
+      "word": "one",
+      "count": 1305
+    },
+    {
+      "word": "last",
+      "count": 1129
+    },
+    {
+      "word": "government",
+      "count": 1051
+    },
+    {
+      "word": "people",
+      "count": 1034
+    },
+    {
+      "word": "first",
+      "count": 1033
+    },
+    {
+      "word": "two",
+      "count": 1027
+    },
+    {
+      "word": "time",
+      "count": 971
+    },
+    {
+      "word": "bn",
+      "count": 906
+    },
+    {
+      "word": "world",
+      "count": 869
+    },
+    {
+      "word": "best",
+      "count": 847
+    },
+    {
+      "word": "years",
+      "count": 814
+    },
+    {
+      "word": "uk",
+      "count": 772
+    },
+    {
+      "word": "film",
+      "count": 746
+    },
+    {
+      "word": "labour",
+      "count": 741
+    },
+    {
+      "word": "told",
+      "count": 739
+    }
+  ],
+  "category_stats": {
+    "business": {
+      "count": 497,
+      "pct": 28.58,
+      "avg_raw_words": 328.0,
+      "median_raw_words": 297.0,
+      "avg_clean_words": 183.19,
+      "avg_chars": 1977.71,
+      "vocab_size": 10756,
+      "top_15_words": [
+        {
+          "word": "said",
+          "count": 1634
+        },
+        {
+          "word": "us",
+          "count": 799
+        },
+        {
+          "word": "bn",
+          "count": 779
+        },
+        {
+          "word": "year",
+          "count": 690
+        },
+        {
+          "word": "mr",
+          "count": 580
+        },
+        {
+          "word": "market",
+          "count": 416
+        },
+        {
+          "word": "company",
+          "count": 411
+        },
+        {
+          "word": "new",
+          "count": 398
+        },
+        {
+          "word": "firm",
+          "count": 357
+        },
+        {
+          "word": "growth",
+          "count": 356
+        },
+        {
+          "word": "last",
+          "count": 353
+        },
+        {
+          "word": "economy",
+          "count": 332
+        },
+        {
+          "word": "government",
+          "count": 331
+        },
+        {
+          "word": "bank",
+          "count": 323
+        },
+        {
+          "word": "sales",
+          "count": 314
+        }
+      ]
+    },
+    "entertainment": {
+      "count": 362,
+      "pct": 20.82,
+      "avg_raw_words": 333.65,
+      "median_raw_words": 263.0,
+      "avg_clean_words": 183.86,
+      "avg_chars": 1940.52,
+      "vocab_size": 10970,
+      "top_15_words": [
+        {
+          "word": "said",
+          "count": 792
+        },
+        {
+          "word": "film",
+          "count": 728
+        },
+        {
+          "word": "best",
+          "count": 573
+        },
+        {
+          "word": "music",
+          "count": 418
+        },
+        {
+          "word": "year",
+          "count": 413
+        },
+        {
+          "word": "one",
+          "count": 359
+        },
+        {
+          "word": "us",
+          "count": 350
+        },
+        {
+          "word": "show",
+          "count": 317
+        },
+        {
+          "word": "new",
+          "count": 306
+        },
+        {
+          "word": "awards",
+          "count": 257
+        },
+        {
+          "word": "first",
+          "count": 238
+        },
+        {
+          "word": "award",
+          "count": 228
+        },
+        {
+          "word": "last",
+          "count": 224
+        },
+        {
+          "word": "years",
+          "count": 221
+        },
+        {
+          "word": "won",
+          "count": 220
+        }
+      ]
+    },
+    "politics": {
+      "count": 391,
+      "pct": 22.48,
+      "avg_raw_words": 453.87,
+      "median_raw_words": 441.0,
+      "avg_clean_words": 238.5,
+      "avg_chars": 2679.13,
+      "vocab_size": 10463,
+      "top_15_words": [
+        {
+          "word": "said",
+          "count": 2107
+        },
+        {
+          "word": "mr",
+          "count": 1558
+        },
+        {
+          "word": "labour",
+          "count": 707
+        },
+        {
+          "word": "government",
+          "count": 685
+        },
+        {
+          "word": "people",
+          "count": 581
+        },
+        {
+          "word": "election",
+          "count": 560
+        },
+        {
+          "word": "blair",
+          "count": 533
+        },
+        {
+          "word": "party",
+          "count": 512
+        },
+        {
+          "word": "minister",
+          "count": 411
+        },
+        {
+          "word": "new",
+          "count": 401
+        },
+        {
+          "word": "brown",
+          "count": 359
+        },
+        {
+          "word": "told",
+          "count": 330
+        },
+        {
+          "word": "uk",
+          "count": 327
+        },
+        {
+          "word": "one",
+          "count": 308
+        },
+        {
+          "word": "howard",
+          "count": 293
+        }
+      ]
+    },
+    "sports": {
+      "count": 489,
+      "pct": 28.12,
+      "avg_raw_words": 326.61,
+      "median_raw_words": 287.0,
+      "avg_clean_words": 170.98,
+      "avg_chars": 1878.1,
+      "vocab_size": 9944,
+      "top_15_words": [
+        {
+          "word": "said",
+          "count": 886
+        },
+        {
+          "word": "year",
+          "count": 477
+        },
+        {
+          "word": "game",
+          "count": 462
+        },
+        {
+          "word": "first",
+          "count": 460
+        },
+        {
+          "word": "england",
+          "count": 444
+        },
+        {
+          "word": "time",
+          "count": 404
+        },
+        {
+          "word": "win",
+          "count": 393
+        },
+        {
+          "word": "two",
+          "count": 375
+        },
+        {
+          "word": "world",
+          "count": 372
+        },
+        {
+          "word": "one",
+          "count": 370
+        },
+        {
+          "word": "last",
+          "count": 363
+        },
+        {
+          "word": "back",
+          "count": 360
+        },
+        {
+          "word": "team",
+          "count": 294
+        },
+        {
+          "word": "players",
+          "count": 286
+        },
+        {
+          "word": "cup",
+          "count": 282
+        }
+      ]
+    }
+  },
+  "dataset_cleaning_stats": {
+    "raw_total_articles": 2225,
+    "raw_category_counts": {
+      "sports": 511,
+      "business": 510,
+      "politics": 417,
+      "tech": 401,
+      "entertainment": 386
+    },
+    "excluded_other_categories": 401,
+    "missing_title_in_target": 0,
+    "missing_text_in_target": 0,
+    "removed_missing_or_invalid": 0,
+    "removed_exact_duplicates": 48,
+    "removed_near_duplicates": 37,
+    "cleaned_total_articles": 1739,
+    "cleaned_category_counts": {
+      "business": 497,
+      "sports": 489,
+      "politics": 391,
+      "entertainment": 362
+    },
+    "dataset_source": "BBC News Full-Text Dataset (Greene & Cunningham, UCD / ICML 2006)",
+    "dataset_url": "http://mlg.ucd.ie/files/datasets/bbc-fulltext.zip",
+    "target_categories": [
+      "business",
+      "entertainment",
+      "politics",
+      "sports"
+    ]
+  }
+}

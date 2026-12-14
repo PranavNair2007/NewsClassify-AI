@@ -1,0 +1,11 @@
+flowchart LR
+    Reporter((Reporter / User)) --> UC1([Classify Single Article])
+    Reporter --> UC2([Upload Bulk CSV Batch])
+    Reporter --> UC3([Explore Dataset & EDA])
+    Reporter --> UC4([Learn Naive Bayes Math])
+    Editor((Newsroom Editor)) --> UC5([Review Flagged Articles])
+    Editor --> UC6([Approve or Correct Category])
+    Editor --> UC7([Assign Secondary Category])
+    Editor --> UC8([Audit & Export History])
+    MLEng((ML Engineer)) --> UC9([Run Evaluation Metrics])
+    MLEng --> UC10([Controlled Retraining])

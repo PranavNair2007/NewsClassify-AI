@@ -1,0 +1,6 @@
+article_id,headline,actual_category,predicted_category,confidence_pct,second_category,second_confidence_pct,possible_reason
+968,UK firms 'embracing e-commerce',Politics,Business,100.0,Politics,0.0,Shared vocabulary pulled score toward Business; actual category was runner-up at 0.0%.
+1370,Ferdinand casts doubt over Glazer,Sports,Business,100.0,Sports,0.0,Shared vocabulary pulled score toward Business; actual category was runner-up at 0.0%.
+810,Kidman wins photographer battle,Entertainment,Politics,100.0,Entertainment,0.0,Shared vocabulary pulled score toward Politics; actual category was runner-up at 0.0%.
+106,Golden rule 'intact' says ex-aide,Business,Politics,100.0,Business,0.0,Shared vocabulary pulled score toward Politics; actual category was runner-up at 0.0%.
+213,US bank boss hails 'genius' Smith,Business,Politics,100.0,Business,0.0,Shared vocabulary pulled score toward Politics; actual category was runner-up at 0.0%.

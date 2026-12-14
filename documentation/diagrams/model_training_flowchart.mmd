@@ -1,0 +1,10 @@
+flowchart TD
+    A[BBC News Dataset Collection] --> B[Data Cleaning & Deduplication]
+    B --> C[Exploratory Data Analysis]
+    C --> D[Stratified Split 70/15/15]
+    D --> E[CountVectorizer Fit on Train Only]
+    E --> F[Multinomial Naive Bayes Training]
+    F --> G[Validation Tuning: Alpha & Thresholds]
+    G --> H[Held-Out Test Set Evaluation]
+    H --> I[Save Joblib Pipeline & Metadata]
+    I --> J[Streamlit Cloud Deployment]

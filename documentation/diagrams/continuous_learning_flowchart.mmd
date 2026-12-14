@@ -1,0 +1,8 @@
+flowchart LR
+    A[Editor Feedback] --> B[Verification & Deduplication]
+    B --> C[Merge with Original Train Split]
+    C --> D[Retrain Candidate Pipeline]
+    D --> E[Evaluate on Protected Test Set]
+    E --> F{Macro F1 >= Current Model & Approved?}
+    F -->|Yes| G[Promote New Version & Mark Feedback Used]
+    F -->|No| H[Reject Candidate / Keep Active Model]

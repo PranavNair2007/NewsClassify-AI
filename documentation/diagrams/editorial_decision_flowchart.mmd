@@ -1,0 +1,13 @@
+flowchart TD
+    A[Article Input: Headline + Body] --> B[Preprocess & Predict Probabilities]
+    B --> C{Recognized Tokens >= 2 & Vocab Coverage >= 20%?}
+    C -->|No| F[Flag: Uncertain / Out-of-Domain Review]
+    C -->|Yes| D{Top1 - Top2 >= 15 pp?}
+    D -->|No| E[Flag: Overlapping Categories Review]
+    D -->|Yes| G{Max Probability >= 80%?}
+    G -->|Yes| H[Auto-Categorise Primary Section]
+    G -->|No| I[Forward to Editorial Review Queue]
+    F --> J[Human Editor Approval or Correction]
+    E --> J
+    I --> J
+    J --> K[Store Verified Feedback in SQLite]
